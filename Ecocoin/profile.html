@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecocoin — Личный Профиль</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo"><a href="index.html">Ecocoin</a></div>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="map.html">Карта баков</a>
+        </nav>
+        <div class="user-actions">
+            <a href="#" class="btn btn-login" id="logout-btn">Выход</a>
+            <a href="profile.html" class="btn btn-primary active">Профиль</a> 
+        </div>
+    </header>
+
+    <main class="profile-dashboard">
+        <aside class="sidebar">
+            <div class="user-info">
+                <img src="placeholder_avatar.png" alt="Аватар пользователя" class="avatar">
+                <div class="profile-header">
+                    <h2 id="profile-username">Имя пользователя</h2>
+                    <p>Баланс: <span id="profile-coins">0</span> Ecocoin</p>
+                </div>
+            </div>
+            <nav class="profile-nav">
+                <a href="#overview" class="active" data-section="overview">📊 Обзор</a>
+                <a href="#history" data-section="history" id="history-tab">📝 История Сортировки</a>
+                <a href="#rewards" data-section="rewards">🎁 Обмен Ecocoin</a>
+                <a href="#achievements" data-section="achievements">🏅 Достижения</a>
+                <a href="#settings" data-section="settings">⚙️ Настройки</a>
+            </nav>
+        </aside>
+
+        
+        <section class="dashboard-content">
+
+            <div id="overview" class="content-section active">
+                <h1>Обзор Профиля</h1>
+                <p class="section-description">Краткая сводка вашей активности и баланса Ecocoin.</p>
+                
+                <div class="overview-grid">
+                    <div class="overview-card balance-card">
+                        <h3>Текущий Баланс</h3>
+                        <span class="main-number">345 <small>Ecocoin</small></span>
+                        <p>Накоплено за текущий месяц: +45 Ecocoin</p>
+                    </div>
+                    <div class="overview-card stats-card">
+                        <h3>Ваш Вклад</h3>
+                        <span class="main-number small">85 <small>кг</small></span>
+                        <p>Пластика и бумаги отправлено на переработку.</p>
+                    </div>
+                    <div class="overview-card impact-card">
+                        <h3>Сэкономлено</h3>
+                        <span class="main-number small">15 <small>кг</small></span>
+                        <p>Эквивалентно 3 деревьям, спасенным от вырубки.</p>
+                    </div>
+                    
+                    <!-- <div class="overview-card qr-card">
+                        <h3>Ваш QR-Идентификатор</h3>
+                        <div class="qr-placeholder" id="qrcode-area">
+                    </div>
+                        <p class="qr-caption">Сканируйте этот код на умном контейнере, чтобы начать сортировку и получить Ecocoin.</p>
+                        <button class="btn btn-primary btn-small qr-refresh-btn">Обновить код</button>
+                </div> -->
+              
+                <section id="reports-section" class="profile-section">
+                    <h3>Фото-отчёт</h3>
+                    <form id="report-form">
+                        <div class="input-group">
+                        <label for="report-photo">Фото отчёта</label>
+                        <input type="file" id="report-photo" name="photo" accept="image/*" required>
+                        </div>
+                        <div class="input-group">
+                        <label for="report-description">Комментарий (необязательно)</label>
+                        <textarea id="report-description" name="description" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Отправить отчёт</button>
+                    </form>
+                    <p id="report-message" class="small-text"></p>
+                </section>
+
+                 
+
+                </div>
+            </div>
+            
+            
+            <div id="history" class="content-section hidden" >
+                <h1>История Сортировки</h1>
+                <p class="section-description">Полный список всех ваших транзакций и сданных отходов.</p>
+
+                <div id="history-list" class="history-grid">
+                    <!-- карточки отчётов будут подставляться сюда через JS -->
+                </div>
+            </div>
+
+
+            <div id="rewards" class="content-section hidden">
+                <h1>Обмен Ecocoin</h1>
+                <p class="section-description">Выберите, на что вы хотите обменять свои Ecocoin.</p>
+                
+                <div class="reward-item">
+                <img src="placeholder_reward_1.png" alt="Скидка">
+                      <h4>Скидка 20% на Эко-сумку</h4>
+                      <p>200 Ecocoin</p>
+                      <button class="btn btn-primary reward-exchange-btn" 
+                              data-cost="200"
+                              data-reward="eco_bag_20">
+                          Обменять
+                      </button>
+                  </div>
+
+                  <div class="reward-item">
+                      <img src="placeholder_reward_2.png" alt="Купон">
+                      <h4>Купон на кофе в Urbo Coffee</h4>
+                      <p>50 Ecocoin</p>
+                      <button class="btn btn-primary reward-exchange-btn" 
+                              data-cost="50"
+                              data-reward="urbo_coffee_coupon">
+                          Обменять
+                      </button>
+                  </div>
+
+                  <div class="reward-item">
+                      <img src="placeholder_reward_3.png" alt="Бонус">
+                      <h4>10% Бонус на счет Onay</h4>
+                      <p>500 Ecocoin</p>
+                      <button class="btn btn-primary reward-exchange-btn"
+                              data-cost="500"
+                              data-reward="onay_bonus_10">
+                          Обменять
+                      </button>
+                  </div>
+
+                </div>
+                </div>
+
+            <div id="achievements" class="content-section hidden">
+                <h1>Мои Достижения</h1>
+                <p class="section-description">Отслеживайте свои успехи и получайте уникальные значки за вклад в экологию.</p>
+                
+                <div class="achievements-grid">
+                
+                <div class="achievement-card completed">
+                    <div class="achievement-icon">🏆</div>
+                    <h3>Зеленый Новичок</h3>
+                    <p>Сортировать первые 5 кг отходов.</p>
+                    <span class="status">Выполнено</span>
+                </div>
+
+                <div class="achievement-card completed">
+                    <div class="achievement-icon">♻️</div>
+                    <h3>Мастер Пластика</h3>
+                    <p>Сдать 50 кг пластика категории PET.</p>
+                    <span class="status">Выполнено</span>
+                </div>
+
+                <div class="achievement-card in-progress">
+                    <div class="achievement-icon">🌲</div>
+                    <h3>Спаситель Леса</h3>
+                    <p>Сдать 100 кг бумажных отходов (текущий: 35/100 кг).</p>
+                    <div class="progress-bar">
+                        <div style="width: 35%;"></div>
+                    </div>
+                    <span class="status">В процессе (35%)</span>
+                </div>
+
+                <div class="achievement-card locked">
+                    <div class="achievement-icon">💎</div>
+                    <h3>Эко-Эксперт</h3>
+                    <p>Сдать все 7 видов перерабатываемых отходов.</p>
+                    <span class="status">Не начато</span>
+                </div>
+
+            </div>
+                </div>
+
+            <div id="settings" class="content-section hidden">
+              <h1>Настройки Аккаунта</h1>
+              <p class="section-description">Изменение личных данных, пароля и уведомлений.</p>
+              
+              <form class="settings-form" id="password-form">
+                  <div class="input-group">
+                      <label for="old_pass">Старый пароль:</label>
+                      <input type="password" id="old_pass" placeholder="Старый пароль" required>
+                  </div>
+                  <div class="input-group">
+                      <label for="new_pass">Новый пароль:</label>
+                      <input type="password" id="new_pass" placeholder="Новый пароль" required>
+                  </div>
+                  <button type="submit" class="btn btn-primary">Сменить пароль</button>
+              </form>
+             </div>
+
+
+        </section>
+    </main>
+    
+   <script>
+const API_BASE = 'http://localhost:5000/api';
+const BACKEND_BASE = 'http://localhost:5000';
+
+function getAuthToken() {
+    return localStorage.getItem('ecocoin_token');
+}
+
+
+
+function getCurrentUser() {
+    const raw = localStorage.getItem('ecocoin_user');
+    return raw ? JSON.parse(raw) : null;
+}
+
+function setCurrentUser(user) {
+    localStorage.setItem('ecocoin_user', JSON.stringify(user));
+    document.getElementById('profile-username').textContent = user.username;
+    document.getElementById('profile-coins').textContent = user.eco_coins;
+}
+/* ======================= КРАСИВЫЙ POPUP ======================= */
+function showPopup(title, text) {
+    document.getElementById("popup-title").textContent = title;
+    document.getElementById("popup-text").textContent = text;
+
+    document.getElementById("popup").classList.remove("hidden");
+
+    document.getElementById("popup-close").onclick = () => {
+        document.getElementById("popup").classList.add("hidden");
+    };
+}
+
+/* ======================= ОБМЕН ECOS ======================= */
+document.addEventListener("DOMContentLoaded", function () {
+    const token = getAuthToken();
+    const buttons = document.querySelectorAll('.reward-exchange-btn');
+
+    buttons.forEach(btn => {
+        btn.addEventListener("click", async () => {
+            const cost = Number(btn.dataset.cost);
+            const rewardType = btn.dataset.reward;
+
+            const user = getCurrentUser();
+            if (user.eco_coins < cost) {
+                showPopup("Недостаточно Ecocoin", "У вас недостаточно монет для этого обмена.");
+                return;
+            }
+
+            // визуальная анимация загрузки
+            btn.classList.add("loading");
+
+            try {
+                const res = await fetch(API_BASE + "/exchange", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "Authorization": "Bearer " + token
+                    },
+                    body: JSON.stringify({ amount: cost, rewardType })
+                });
+
+                const data = await res.json();
+
+                btn.classList.remove("loading");
+
+                if (!res.ok) {
+                    showPopup("Ошибка", data.message || "Не удалось выполнить обмен");
+                    return;
+                }
+
+                // обновляем баланс пользователя
+                if (data.user) {
+                    setCurrentUser(data.user);
+                }
+
+                // показываем popup успеха
+                showPopup("Обмен выполнен!", `Вы успешно обменяли ${cost} Ecocoin.`);
+
+                // автообновление истории
+                loadHistoryReports();
+
+            } catch (err) {
+                btn.classList.remove("loading");
+                console.error(err);
+                showPopup("Ошибка соединения", "Не удалось подключиться к серверу.");
+            }
+        });
+    });
+});
+
+
+/* ======================= ЗАГРУЗКА ИСТОРИИ ======================= */
+async function loadHistoryReports() {
+    const token = getAuthToken();
+    const container = document.getElementById('history-list');
+
+    if (!container) return;
+    container.innerHTML = "<p>Загрузка...</p>";
+
+    try {
+        const res = await fetch(API_BASE + '/reports/my', {
+            headers: { 'Authorization': 'Bearer ' + token }
+        });
+
+        const reports = await res.json();
+        console.log("REPORTS:", reports);
+
+        if (!Array.isArray(reports) || reports.length === 0) {
+            container.innerHTML = "<p>История пока пуста.</p>";
+            return;
+        }
+
+        container.innerHTML = "";
+
+        reports.forEach(r => {
+            const d = new Date(r.created_at);
+            const card = document.createElement('div');
+            card.className = "history-card";
+
+            card.innerHTML = `
+                <img src="${BACKEND_BASE + r.image_path}" alt="Фото отчёта">
+                <div class="history-info">
+                    <p>${r.description || "Без описания"}</p>
+                    <p class="history-coins">+${r.coins_awarded} Ecocoin</p>
+                    <p class="history-date">${d.toLocaleDateString()} ${d.toLocaleTimeString()}</p>
+                </div>
+            `;
+
+            container.appendChild(card);
+        });
+    } catch (err) {
+        console.error(err);
+        container.innerHTML = "<p>Ошибка загрузки истории</p>";
+    }
+}
+
+/* ======================= ПЕРЕКЛЮЧЕНИЕ ВКЛАДОК ======================= */
+document.addEventListener('DOMContentLoaded', function () {
+    const user = getCurrentUser();
+    const token = getAuthToken();
+
+    if (!user || !token) {
+        window.location.href = "login.html";
+        return;
+    }
+
+    setCurrentUser(user);
+
+    const navLinks = document.querySelectorAll('.profile-nav a');
+    const contentSections = document.querySelectorAll('.content-section');
+
+    function switchSection(targetId) {
+        contentSections.forEach(section => {
+            section.classList.add('hidden');
+            section.classList.remove('active');
+        });
+
+        const target = document.getElementById(targetId);
+        if (target) {
+            target.classList.remove('hidden');
+            target.classList.add('active');
+        }
+
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.dataset.section === targetId) {
+                link.classList.add('active');
+            }
+        });
+
+        if (targetId === "history") {
+            loadHistoryReports();
+        }
+    }
+
+    navLinks.forEach(link => {
+        link.addEventListener('click', e => {
+            e.preventDefault();
+            switchSection(link.dataset.section);
+        });
+    });
+
+    switchSection("overview"); // стартовая вкладка
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+    const form = document.getElementById("password-form");
+    if (!form) return;
+
+    form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        const oldPass = document.getElementById("old_pass").value.trim();
+        const newPass = document.getElementById("new_pass").value.trim();
+        const token = getAuthToken();
+
+        if (newPass.length < 6) {
+            showPopup("Ошибка", "Новый пароль должен быть минимум 6 символов.");
+            return;
+        }
+
+        try {
+            const res = await fetch(API_BASE + "/auth/change-password", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                    "Authorization": "Bearer " + token
+                },
+                body: JSON.stringify({
+                    old_password: oldPass,
+                    new_password: newPass
+                })
+            });
+
+            const data = await res.json();
+
+            if (!res.ok) {
+                showPopup("Ошибка", data.message || "Не удалось сменить пароль");
+                return;
+            }
+
+            showPopup("Готово!", "Пароль успешно изменён ✔");
+
+            form.reset();
+
+        } catch (err) {
+            showPopup("Ошибка соединения", "Проблема с сервером.");
+        }
+    });
+});
+
+
+/* ======================= ОТПРАВКА ОТЧЁТА ======================= */
+document.addEventListener('DOMContentLoaded', function () {
+    const token = getAuthToken();
+    const form = document.getElementById('report-form');
+
+    if (!form) return;
+
+    form.addEventListener('submit', async e => {
+        e.preventDefault();
+
+        const fileInput = document.getElementById('report-photo');
+        if (!fileInput.files[0]) {
+            alert("Выберите фото");
+            return;
+        }
+
+        const formData = new FormData();
+        formData.append('photo', fileInput.files[0]);
+        formData.append('description', document.getElementById('report-description').value);
+
+        const res = await fetch(API_BASE + '/reports/upload', {
+            method: "POST",
+            headers: { "Authorization": "Bearer " + token },
+            body: formData
+        });
+
+        const data = await res.json();
+
+        if (res.ok) {
+            alert("Отчёт загружен! Ecocoin начислены.");
+            setCurrentUser(data.user);
+        } else {
+            alert(data.message || "Ошибка загрузки отчёта.");
+        }
+    });
+});
+/* ======================= СМЕНА ПАРОЛЯ ======================= */
+document.addEventListener('DOMContentLoaded', function () {
+    const form = document.getElementById('password-form');
+    if (!form) return;
+
+    form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+
+        const oldPass = document.getElementById('old_pass').value.trim();
+        const newPass = document.getElementById('new_pass').value.trim();
+        const token = getAuthToken();
+
+        if (!oldPass || !newPass) {
+            showPopup('Ошибка', 'Заполните оба поля.');
+            return;
+        }
+
+        if (newPass.length < 6) {
+            showPopup('Ошибка', 'Новый пароль должен быть не менее 6 символов.');
+            return;
+        }
+
+        try {
+            const res = await fetch(API_BASE + '/auth/change-password', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Authorization': 'Bearer ' + token
+                },
+                body: JSON.stringify({
+                    old_password: oldPass,
+                    new_password: newPass
+                })
+            });
+
+            const data = await res.json();
+
+            if (!res.ok) {
+                showPopup('Ошибка', data.message || 'Не удалось сменить пароль.');
+                return;
+            }
+
+            showPopup('Готово', 'Пароль успешно изменён ✅');
+            form.reset();
+        } catch (err) {
+            console.error(err);
+            showPopup('Ошибка соединения', 'Проблема с подключением к серверу.');
+        }
+    });
+});
+
+/* ======================= ВЫХОД ИЗ АККАУНТА ======================= */
+document.addEventListener("DOMContentLoaded", () => {
+    const logoutBtn = document.getElementById("logout-btn");
+    if (logoutBtn) {
+        logoutBtn.addEventListener("click", (e) => {
+            e.preventDefault();
+
+            // Удаляем токен и данные пользователя
+            localStorage.removeItem("ecocoin_token");
+            localStorage.removeItem("ecocoin_user");
+
+            // Перенаправляем на страницу входа
+            window.location.href = "login.html";
+        });
+    }
+});
+
+const buttons = document.querySelectorAll('.reward-exchange-btn');
+
+</script>
+<div id="popup" class="popup hidden">
+    <div class="popup-content">
+        <h3 id="popup-title">Успех!</h3>
+        <p id="popup-text">Ваш обмен выполнен.</p>
+        <button id="popup-close" class="btn popup-btn">OK</button>
+    </div>
+</div>
+
+
+    
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+</body>
+</html>

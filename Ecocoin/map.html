@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecocoin — Карта баков</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">Ecocoin</a> 
+        </div>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="#">Преимущества</a>
+            <a href="#" class="active">Карта баков</a>
+        </nav>
+        <div class="user-actions">
+            <a href="#" class="btn btn-login">Войти</a>
+            <a href="#" class="btn btn-primary">Профиль</a>
+        </div>
+    </header>
+
+    <main class="map-page-content">
+        <h1>Найти ближайший Ecocoin</h1>
+        <p class="map-subtitle">Мы постоянно расширяем нашу сеть. Используйте фильтр, чтобы найти подходящий контейнер.</p>
+
+        <div class="map-controls">
+            <input type="text" placeholder="Введите адрес или район..." class="search-input">
+            <select class="filter-select">
+                <option value="all">Все типы отходов</option>
+                <option value="plastic">Пластик</option>
+                <option value="paper">Бумага</option>
+                <option value="glass">Стекло</option>
+            </select>
+        </div>
+
+        <div class="map-container">
+            <div id="interactive-map-area">
+                <p>Здесь будет отображаться интерактивная карта (требуется JavaScript API)</p>
+                <p>📍 Ближайшие баки: Ул. Зеленая, 10 • Проспект Экологии, 5 • Центр переработки, 2Б</p>
+            </div>
+        </div>
+
+    </main>
+    
+    <footer class="footer">
+        <p>&copy; 2025 Ecocoin. Экология и технологии.</p>
+    </footer>
+
+</body>
+</html>

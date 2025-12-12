@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecocoin — Регистрация</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">Ecocoin</a> 
+        </div>
+        <nav class="nav">
+            <a href="#">Как это работает?</a>
+            <a href="#">Преимущества</a>
+            <a href="map.html">Карта баков</a>
+        </nav>
+        <div class="user-actions">
+            <a href="login.html" class="btn btn-login">Войти</a>
+            <a href="register.html" class="btn btn-primary">Регистрация</a>
+        </div>
+    </header>
+
+    <div class="auth-container">
+        <div class="auth-box">
+            <div class="auth-header">
+                <div class="logo"><a href="index.html">Ecocoin</a></div>
+                <h2>Создайте свой аккаунт</h2>
+                <p>Начните свой путь к более зеленому будущему и получайте вознаграждения.</p>
+            </div>
+
+            <form action="#" method="POST" class="auth-form">
+                <div class="input-group">
+                    <label for="username">Имя пользователя</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="email">Электронная почта</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+
+                <div class="input-group checkbox-group">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">Я согласен с <a href="#">условиями</a> и <a href="#">политикой конфиденциальности</a>.</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full-width">Зарегистрироваться</button>
+            </form>
+
+            <div class="auth-footer-link">
+                Уже есть аккаунт? <a href="login.html">Войти</a>
+            </div>
+        </div>
+    </div>
+<script>
+  const API_BASE = 'http://localhost:5000/api';
+
+  document.addEventListener('DOMContentLoaded', function () {
+    const form = document.querySelector('form');
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const username = form.username.value;
+      const email = form.email.value;
+      const password = form.password.value;
+      const terms = form.terms.checked;
+
+      if (!terms) {
+        alert('Нужно принять условия использования');
+        return;
+      }
+
+      try {
+        const res = await fetch(API_BASE + '/auth/register', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ username, email, password })
+        });
+
+        const data = await res.json();
+
+        if (!res.ok) {
+          alert(data.message || 'Ошибка регистрации');
+          return;
+        }
+
+        localStorage.setItem('ecocoin_token', data.token);
+        localStorage.setItem('ecocoin_user', JSON.stringify(data.user));
+
+        window.location.href = 'profile.html';
+      } catch (err) {
+        console.error(err);
+        alert('Ошибка соединения с сервером');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

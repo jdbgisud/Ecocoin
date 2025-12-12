@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecocoin — Сортируй. Зарабатывай. Спасай.</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body class="theme-dark">
+
+    <!-- ===== HEADER ===== -->
+    <header class="header header-glass">
+        <div class="logo">
+            <a href="index.html">Ecocoin</a> 
+        </div>
+        <nav class="nav">
+            <a href="#how" class="nav-link">Как это работает?</a>
+            <a href="#advantages" class="nav-link">Преимущества</a>
+            <a href="map.html" class="nav-link">Карта баков</a>
+        </nav>
+        <div class="user-actions">
+            <a href="profile.html" class="btn btn-login">Войти</a>
+            <a href="register.html" class="btn btn-primary">Регистрация</a>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <main class="hero">
+        <div class="hero-bg parallax-bg"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <div class="hero-text reveal">
+                <h1>Ecocoin: сортируй отходы — зарабатывай цифровые монеты.</h1>
+                <p>Интеллектуальные контейнеры, которые награждают тебя за заботу о планете.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-large start-sorting-btn">
+                        Начать сортировать
+                    </button>
+                    <a href="#how" class="btn btn-ghost">Узнать подробнее</a>
+                </div>
+                <div class="hero-meta">
+                    <span>⚡ Начни за 1 минуту</span>
+                    <span>♻ Первые монеты — после первой сортировки</span>
+                </div>
+            </div>
+
+            <div class="hero-stats reveal">
+                <div class="hero-stat-card">
+                    <span class="hero-stat-label">Пользователей:</span>
+                    <span class="hero-stat-number" id="stat-users">0</span>
+                </div>
+                <div class="hero-stat-card">
+                    <span class="hero-stat-label">Кг пластика переработано:</span>
+                    <span class="hero-stat-number" id="stat-plastic">0</span>
+                </div>
+                <div class="hero-stat-card">
+                    <span class="hero-stat-label">Точек приема:</span>
+                    <span class="hero-stat-number" id="stat-locations">0</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="how-it-works section-padding" id="how">
+        <h2 class="section-title reveal">Как это работает?</h2>
+        <p class="section-subtitle reveal">Три шага от мусора до Ecocoin.</p>
+
+        <div class="steps">
+            <div class="step reveal">
+                <div class="step-badge">1</div>
+                <div class="icon">🔍</div>
+                <h3>Найди бак Ecocoin</h3>
+                <p>Открой карту — мы покажем ближайшие интеллектуальные контейнеры.</p>
+                <a href="map.html" class="step-link">Открыть карту →</a>
+            </div>
+            <div class="step reveal">
+                <div class="step-badge">2</div>
+                <div class="icon">♻️</div>
+                <h3>Сканируй и сортируй</h3>
+                <p>Сканируешь свой профиль, выбираешь тип отходов, загружаешь вторсырьё.</p>
+                <p class="step-mini">Контейнер сам взвесит и определит тип отходов.</p>
+            </div>
+            <div class="step reveal">
+                <div class="step-badge">3</div>
+                <div class="icon">💰</div>
+                <h3>Получай Ecocoin</h3>
+                <p>Монеты начисляются мгновенно на твой профиль. Обменивай их на бонусы.</p>
+                <a href="profile.html" class="step-link">Перейти в профиль →</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===== ADVANTAGES ===== -->
+    <section class="advantages section-padding" id="advantages">
+        <h2 class="section-title reveal">Почему Ecocoin?</h2>
+        <p class="section-subtitle reveal">Мы объединяем экологию, финтех и игровой опыт.</p>
+
+        <div class="advantage-list">
+            <div class="advantage-card reveal">
+                <div class="icon">🎁</div>
+                <h3>Реальные бонусы</h3>
+                <p>Скидки, купоны и кешбек от эко-брендов и локального бизнеса.</p>
+            </div>
+            <div class="advantage-card reveal">
+                <div class="icon">🌍</div>
+                <h3>Измеримый вклад</h3>
+                <p>В профиле видно, сколько ресурсов ты спас и сколько CO₂ не попало в атмосферу.</p>
+            </div>
+            <div class="advantage-card reveal">
+                <div class="icon">📱</div>
+                <h3>Всегда под рукой</h3>
+                <p>Удобный веб-профиль и карта контейнеров — сортировка становится привычкой.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===== TECH ===== -->
+    <section class="tech-section section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Технологии ради прозрачности</h2>
+            <p class="subtitle reveal">Каждый килограмм учтён. Каждый Ecocoin подтверждён.</p>
+            <div class="tech-features">
+                <div class="feature-card reveal">
+                    <div class="icon">🤖</div>
+                    <h3>ИИ-распознавание</h3>
+                    <p>Контейнеры определяют тип и вес отходов, чтобы начислить честное количество монет.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="icon">🔗</div>
+                    <h3>Надёжный учёт</h3>
+                    <p>Все операции фиксируются в защищённой системе. Ты всегда видишь свою историю.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="icon">📊</div>
+                    <h3>Личная аналитика</h3>
+                    <p>Графики, статистика, достижения — мотивация продолжать сортировать каждый день.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===== COMMUNITY STATS ===== -->
+    <section class="testimonials-section section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Наше сообщество в цифрах</h2>
+            <p class="section-subtitle reveal">Данные подгружаются в реальном времени.</p>
+            <div class="stats-grid reveal">
+                <div class="stat-item">
+                    <span class="number" data-target-id="stat-users">0</span>
+                    <span class="label">Активных пользователей</span>
+                </div>
+                <div class="stat-item">
+                    <span class="number" data-target-id="stat-plastic">0</span>
+                    <span class="label">Кг отсортированного пластика</span>
+                </div>
+                <div class="stat-item">
+                    <span class="number" data-target-id="stat-locations">0</span>
+                    <span class="label">Точек приёма Ecocoin</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===== PARTNERS ===== -->
+    <section class="partners-section section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Обменивайте Ecocoin на реальную выгоду</h2>
+            <p class="subtitle reveal">Партнёры, которые разделяют ценности устойчивого развития.</p>
+            <div class="partners-logo-grid reveal">
+                <div class="partner-logo">Urbo Coffee</div>
+                <div class="partner-logo">Halyk Банк</div>
+                <div class="partner-logo">Onay</div>
+                <div class="partner-logo">Narxoz University</div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===== FINAL CTA ===== -->
+    <section class="final-cta section-padding">
+        <div class="cta-content reveal">
+            <h2>Готов начать менять мир вокруг?</h2>
+            <p>Зарегистрируйся, загрузи первый отчёт — и получи свои первые Ecocoin уже сегодня.</p>
+            <button class="btn btn-primary btn-large start-sorting-btn">
+                Зарегистрироваться и начать
+            </button>
+        </div>
+    </section>
+    
+    <!-- ===== MAP PREVIEW ===== -->
+    <section class="map-section section-padding">
+        <h2 class="section-title reveal">Карта баков Ecocoin</h2>
+        <p class="section-subtitle reveal">Смотри, как сеть умных контейнеров растёт по городу.</p>
+        <div class="map-placeholder reveal">
+            <p>Здесь будет интерактивная карта.</p>
+        </div>
+        <a href="map.html" class="btn btn-primary btn-large reveal">Посмотреть на карте</a>
+    </section>
+
+    <!-- ===== LEADERBOARD (можно позже привязать к бэку) ===== -->
+    <section class="leaderboard-section section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">🏆 Наши эко-герои</h2>
+            <p class="section-subtitle reveal">Лидеры по объёму сданных отходов за месяц.</p>
+
+            <div class="leaderboard-grid reveal">
+                <div class="leader-card rank-2">
+                    <span class="rank-badge">🥈</span>
+                    <img src="avatar_2.png" alt="Аватар Айдос" class="leader-avatar">
+                    <h4>Айдос С.</h4>
+                    <p class="stat-main">125 кг</p>
+                    <p class="stat-secondary">переработано</p>
+                </div>
+                
+                <div class="leader-card rank-1">
+                    <span class="rank-badge">🥇</span>
+                    <img src="avatar_1.png" alt="Аватар Азамат" class="leader-avatar">
+                    <h4>Азамат Ж.</h4>
+                    <p class="stat-main">155 кг</p>
+                    <p class="stat-secondary">переработано</p>
+                </div>
+                
+                <div class="leader-card rank-3">
+                    <span class="rank-badge">🥉</span>
+                    <img src="avatar_3.png" alt="Аватар Мадина" class="leader-avatar">
+                    <h4>Мадина Т.</h4>
+                    <p class="stat-main">102 кг</p>
+                    <p class="stat-secondary">переработано</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <p>&copy; 2025 Ecocoin. Экология и технологии.</p>
+    </footer>
+
+    <!-- ===== SIMPLE MODAL (на будущее) ===== -->
+    <div id="info-modal" class="modal hidden">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <h3>Ecocoin</h3>
+            <p>Ecocoin — платформа, которая превращает сортировку отходов в понятную и выгодную привычку.</p>
+            <button class="btn btn-primary" id="modal-close-btn">Понятно</button>
+        </div>
+    </div>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script>
+    const API_BASE = 'http://localhost:5000/api';
+
+    function isAuthenticated() {
+        return !!localStorage.getItem('ecocoin_token');
+    }
+
+    // Обработка кнопок "Начать сортировать"
+    document.addEventListener('DOMContentLoaded', () => {
+        const startButtons = document.querySelectorAll('.start-sorting-btn');
+
+        startButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                if (isAuthenticated()) {
+                    window.location.href = 'profile.html';
+                } else {
+                    window.location.href = 'register.html';
+                }
+            });
+        });
+    });
+
+    // Reveal-анимации при скролле
+    document.addEventListener('DOMContentLoaded', () => {
+        const revealEls = document.querySelectorAll('.reveal');
+
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.15 }
+        );
+
+        revealEls.forEach(el => observer.observe(el));
+    });
+
+    // Простенький параллакс для Hero-бэкграунда
+    document.addEventListener('scroll', () => {
+        const bg = document.querySelector('.parallax-bg');
+        if (!bg) return;
+        const offset = window.scrollY * 0.3;
+        bg.style.transform = `translateY(${offset}px)`;
+    });
+
+    // Динамическая подгрузка статистики с backend
+    document.addEventListener('DOMContentLoaded', async () => {
+        try {
+            const res = await fetch(API_BASE + '/stats/community');
+            if (!res.ok) return;
+            const data = await res.json();
+
+            animateCounter('stat-users', data.users || 0);
+            animateCounter('stat-plastic', data.plasticKg || 0);
+            animateCounter('stat-locations', data.locations || 0);
+        } catch (e) {
+            console.error('Ошибка загрузки статистики:', e);
+        }
+    });
+
+    function animateCounter(id, targetValue, duration = 1200) {
+        const el = document.getElementById(id);
+        if (!el) return;
+        const start = 0;
+        const startTime = performance.now();
+
+        function tick(now) {
+            const progress = Math.min((now - startTime) / duration, 1);
+            const value = Math.floor(start + (targetValue - start) * progress);
+            el.textContent = value.toLocaleString('ru-RU');
+            if (progress < 1) requestAnimationFrame(tick);
+        }
+
+        requestAnimationFrame(tick);
+    }
+
+    // Пример модального окна (можно привязать к кнопке)
+    document.addEventListener('DOMContentLoaded', () => {
+        const modal = document.getElementById('info-modal');
+        const closeBtn = document.getElementById('modal-close-btn');
+        if (!modal || !closeBtn) return;
+
+        closeBtn.addEventListener('click', () => {
+            modal.classList.add('hidden');
+        });
+    });
+    </script>
+</body>
+</html>

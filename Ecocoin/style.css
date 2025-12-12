@@ -1,0 +1,1562 @@
+/* Переменные для Цветов */
+:root {
+    --color-primary: #4CAF50; /* Ярко-зеленый */
+    --color-dark: #388E3C; /* Темно-зеленый (для hover/акцентов) */
+    --color-text: #212121; /* Графитовый */
+    --color-background: #FFFFFF; /* Белый */
+    --color-light-bg: #F5F5F5; /* Светло-серый фон секций */
+}
+
+/* Базовый сброс и шрифт */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: var(--color-background);
+}
+
+/* -------------------- Header -------------------- */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: var(--color-text);
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: var(--color-primary);
+}
+
+/* -------------------- Кнопки (Button) -------------------- */
+
+.btn {
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: background-color 0.3s, color 0.3s;
+    border: 1px solid transparent; /* Для сохранения высоты */
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-dark);
+}
+
+.btn-login {
+    background-color: transparent;
+    color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    margin-right: 10px;
+}
+
+.btn-login:hover {
+    background-color: #e8f5e9; /* Очень светлый зеленый */
+}
+
+.btn-large {
+    padding: 15px 30px;
+    font-size: 1.1em;
+}
+
+/* -------------------- Hero Section -------------------- */
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 5%;
+    background-color: var(--color-light-bg); /* Светлый фон для контраста */
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    color: var(--color-dark);
+}
+
+.hero p {
+    font-size: 1.3em;
+    margin-bottom: 40px;
+}
+
+/* -------------------- How It Works -------------------- */
+
+.how-it-works {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.how-it-works h2 {
+    font-size: 2.2em;
+    margin-bottom: 50px;
+    color: var(--color-dark);
+}
+
+.steps {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.step {
+    flex-basis: 30%;
+    padding: 20px;
+    border-radius: 8px;
+    /* Минималистичная тень для выделения */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); 
+    transition: transform 0.3s;
+}
+
+.step:hover {
+    transform: translateY(-5px);
+}
+
+.icon {
+    font-size: 3em;
+    margin-bottom: 15px;
+    color: var(--color-primary);
+}
+
+.step h3 {
+    margin-bottom: 10px;
+    color: var(--color-primary);
+}
+
+/* -------------------- Footer -------------------- */
+
+.footer {
+    text-align: center;
+    padding: 20px 5%;
+    background-color: var(--color-text); /* Темный фон для контраста */
+    color: var(--color-light-bg);
+    font-size: 0.9em;
+}
+
+/* -------------------- Advantages Section -------------------- */
+
+.advantages {
+    padding: 80px 5%;
+    text-align: center;
+    background-color: var(--color-background); /* Белый фон */
+}
+
+.advantages h2 {
+    font-size: 2.2em;
+    margin-bottom: 50px;
+    color: var(--color-dark); /* Темно-зеленый */
+}
+
+.advantage-list {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.advantage-card {
+    flex-basis: 30%;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    transition: all 0.3s;
+    text-align: left;
+    background-color: var(--color-background);
+    color: #000;
+    opacity: 1;
+    font-weight: 400;
+}
+
+.advantage-card:hover {
+    border-color: var(--color-primary); /* Ярко-зеленая рамка при наведении */
+    box-shadow: 0 8px 15px rgba(76, 175, 80, 0.1); /* Легкий зеленый отблеск */
+    transform: translateY(-3px);
+}
+
+.advantage-card .icon {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    color: var(--color-primary);
+}
+
+.advantage-card h3 {
+    margin-bottom: 10px;
+    color: var(--color-dark);
+}
+
+/* -------------------- Map Section -------------------- */
+
+.map-section {
+    padding: 80px 5%;
+    text-align: center;
+    background-color: var(--color-light-bg); /* Светло-серый фон для контраста */
+}
+
+.map-section h2 {
+    font-size: 2.2em;
+    margin-bottom: 20px;
+    color: var(--color-dark);
+}
+
+.map-section p {
+    font-size: 1.1em;
+    margin-bottom: 40px;
+}
+
+.map-placeholder {
+    width: 100%;
+    max-width: 1200px;
+    height: 400px;
+    background-color: #e0e0e0; /* Серый фон карты */
+    border-radius: 8px;
+    margin: 0 auto 30px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #757575;
+    font-weight: 500;
+    border: 3px solid var(--color-dark); /* Темно-зеленая рамка */
+}
+
+/* -------------------- Адаптивность (для мобильных) -------------------- */
+
+@media (max-width: 768px) {
+    .advantage-list {
+        flex-direction: column;
+    }
+}
+
+/* -------------------- Map Page Specific Styles -------------------- */
+
+.map-page-content {
+    padding: 40px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.map-page-content h1 {
+    color: var(--color-dark);
+    margin-bottom: 10px;
+}
+
+.map-subtitle {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Элементы управления картой (Фильтры, Поиск) */
+.map-controls {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.search-input,
+.filter-select {
+    padding: 12px 15px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    width: 300px;
+    max-width: 100%;
+    transition: border-color 0.3s;
+}
+
+.search-input:focus,
+.filter-select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+}
+
+/* Контейнер для Карты */
+.map-container {
+    width: 100%;
+    height: 600px; /* Высокий блок для карты */
+    border: 2px solid var(--color-dark);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+/* Заглушка (Placeholder) для интерактивной области */
+#interactive-map-area {
+    width: 100%;
+    height: 100%;
+    background-color: #f0f0f0; /* Светлый фон, имитирующий карту */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2em;
+    color: #757575;
+    text-align: center;
+    background-image: repeating-linear-gradient(45deg, #f0f0f0, #f0f0f0 10px, #e6e6e6 10px, #e6e6e6 20px);
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 600px) {
+    .map-controls {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search-input,
+    .filter-select {
+        width: 90%;
+    }
+
+    .map-container {
+        height: 400px;
+    }
+}
+
+/* Добавьте или обновите эти стили в style.css */
+
+.logo a {
+    /* Удаляем стандартное подчеркивание ссылки */
+    text-decoration: none; 
+    /* Убеждаемся, что цвет текста логотипа остается зеленым */
+    color: var(--color-primary); 
+    /* Наследование размера и жирности из родительского .logo */
+    font-size: 1em; 
+    font-weight: inherit;
+    transition: opacity 0.3s;
+}
+
+.logo a:hover {
+    opacity: 0.8;
+}
+
+/* Основной стиль логотипа (остается прежним, но теперь влияет на <a> внутри) */
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+}
+
+/* -------------------- 1. Технология -------------------- */
+
+.tech-section {
+    padding: 80px 5%;
+    text-align: center;
+    background-color: var(--color-light-bg); 
+}
+
+.tech-section h2 {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+    color: var(--color-dark);
+}
+
+.tech-section .subtitle {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.tech-features {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.feature-card {
+    flex-basis: 30%;
+    padding: 30px 20px;
+    border-radius: 8px;
+    background-color: var(--color-background);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    color: #000;
+    opacity: 1;
+    font-weight: 400;
+}
+
+.feature-card .icon {
+    font-size: 3em;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    color: var(--color-dark);
+    margin-bottom: 10px;
+}
+
+/* -------------------- 2. Социальные Доказательства -------------------- */
+
+.testimonials-section {
+    padding: 80px 5%;
+    text-align: center;
+    background-color: var(--color-background);
+}
+
+.testimonials-section h2 {
+    font-size: 2.2em;
+    margin-bottom: 50px;
+    color: var(--color-dark);
+}
+
+.stats-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.stat-item {
+    flex-basis: 30%;
+    padding: 20px;
+    border-left: 5px solid var(--color-primary); /* Минималистичный акцент */
+    text-align: left;
+}
+
+.stat-item .number {
+    display: block;
+    font-size: 3em;
+    font-weight: 700;
+    color: var(--color-primary);
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.stat-item .label {
+    display: block;
+    font-size: 1em;
+    color: var(--color-text);
+}
+
+/* -------------------- 3. Партнеры -------------------- */
+
+.partners-section {
+    padding: 80px 5%;
+    text-align: center;
+    background-color: var(--color-light-bg);
+}
+
+.partners-section h2 {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+    color: var(--color-dark);
+}
+
+.partners-section .subtitle {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.partners-logo-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.partner-logo {
+    font-size: 1.2em;
+    font-weight: 500;
+    color: var(--color-dark);
+    opacity: 0.6;
+    border: 1px solid #ccc;
+    padding: 15px 30px;
+    border-radius: 5px;
+    transition: opacity 0.3s;
+}
+
+.partner-logo:hover {
+    opacity: 1;
+    border-color: var(--color-primary);
+}
+
+/* -------------------- 4. Финальный CTA -------------------- */
+
+.final-cta {
+    padding: 60px 5%;
+    background-color: var(--color-primary); /* Яркий зеленый фон для максимального внимания */
+    color: var(--color-background);
+    text-align: center;
+}
+
+.cta-content h2 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: var(--color-background);
+}
+
+.cta-content p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.final-cta .btn-primary {
+    /* Инверсия стиля кнопки, чтобы она выделялась на зеленом фоне */
+    background-color: var(--color-background);
+    color: var(--color-dark);
+    border: 2px solid var(--color-background);
+}
+
+.final-cta .btn-primary:hover {
+    background-color: #f0f0f0;
+}
+
+/* -------------------- AUTH PAGES (Login & Register) -------------------- */
+
+/* Общий контейнер, который центрирует все на экране */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Занимает всю высоту экрана */
+    background-color: var(--color-light-bg); /* Светлый фон для чистой страницы */
+    padding: 20px;
+}
+
+/* Блок, содержащий форму и заголовок */
+.auth-box {
+    width: 100%;
+    max-width: 400px; /* Ограничиваем ширину для минимализма */
+    background: var(--color-background);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-header h2 {
+    color: var(--color-dark);
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.auth-header p {
+    color: #666;
+    font-size: 0.95em;
+}
+
+/* Форма и поля ввода */
+.auth-form {
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: var(--color-text);
+}
+
+.input-group input[type="email"],
+.input-group input[type="password"],
+.input-group input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+}
+
+.btn-full-width {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1em;
+}
+
+.forgot-link {
+    display: block;
+    text-align: right;
+    font-size: 0.9em;
+    color: var(--color-primary);
+    text-decoration: none;
+    margin-top: 5px;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+/* Ссылка внизу формы (Нет аккаунта? / Уже есть аккаунт?) */
+.auth-footer-link {
+    text-align: center;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.auth-footer-link a {
+    color: var(--color-dark);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-footer-link a:hover {
+    text-decoration: underline;
+}
+
+/* Стили для чекбокса регистрации */
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    font-size: 0.9em;
+    gap: 10px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-top: 4px; /* Выравнивание с текстом */
+}
+
+.checkbox-group label a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+/* -------------------- PROFILE DASHBOARD LAYOUT -------------------- */
+
+.profile-dashboard {
+    display: flex;
+    min-height: calc(100vh - 80px); /* Вычитаем высоту хедера */
+    background-color: var(--color-light-bg);
+}
+
+/* Боковая панель */
+.sidebar {
+    width: 250px;
+    background-color: var(--color-background);
+    padding: 30px 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.user-info {
+    text-align: center;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 3px solid var(--color-primary);
+}
+
+.ecocoin-balance {
+    font-weight: 700;
+    color: var(--color-dark);
+}
+
+.profile-nav {
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-nav a {
+    text-decoration: none;
+    padding: 12px 10px;
+    margin-bottom: 5px;
+    color: var(--color-text);
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.profile-nav a:hover {
+    background-color: #e8f5e9; /* Светло-зеленый hover */
+    color: var(--color-dark);
+}
+
+.profile-nav a.active {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    font-weight: 500;
+}
+
+/* Основной контент дашборда */
+.dashboard-content {
+    flex-grow: 1;
+    padding: 40px;
+}
+
+.dashboard-content h1 {
+    color: var(--color-dark);
+    margin-bottom: 10px;
+}
+
+.section-description {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* -------------------- ACHIEVEMENTS SECTION STYLES -------------------- */
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.achievement-card {
+    background-color: var(--color-background);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eee;
+    transition: transform 0.3s;
+    position: relative;
+}
+
+.achievement-icon {
+    font-size: 3em;
+    margin-bottom: 15px;
+}
+
+.achievement-card h3 {
+    margin-bottom: 5px;
+    color: var(--color-dark);
+}
+
+.achievement-card p {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.8em;
+    font-weight: 700;
+}
+
+/* Стили для статусов */
+
+/* Выполнено (Зеленый) */
+.achievement-card.completed {
+    border-left: 5px solid var(--color-primary);
+}
+
+.achievement-card.completed .achievement-icon {
+    color: var(--color-primary);
+}
+
+.achievement-card.completed .status {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}
+
+/* В процессе (Оранжевый) */
+.achievement-card.in-progress {
+    border-left: 5px solid orange;
+}
+
+.achievement-card.in-progress .achievement-icon {
+    color: orange;
+}
+
+.achievement-card.in-progress .status {
+    background-color: orange;
+    color: var(--color-background);
+}
+
+/* Не начато (Серый/Заблокировано) */
+.achievement-card.locked {
+    opacity: 0.6;
+    filter: grayscale(80%);
+    border-left: 5px solid #ccc;
+}
+
+.achievement-card.locked .achievement-icon {
+    color: #ccc;
+}
+
+.achievement-card.locked .status {
+    background-color: #ccc;
+    color: #333;
+}
+
+/* Прогресс-бар */
+.progress-bar {
+    height: 8px;
+    background-color: #eee;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.progress-bar div {
+    height: 100%;
+    background-color: orange; /* Используем оранжевый для прогресса */
+    transition: width 0.5s;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+    .profile-dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        box-shadow: none;
+        padding-top: 0;
+    }
+
+    .dashboard-content {
+        padding: 20px;
+    }
+
+    .profile-nav {
+        flex-direction: row;
+        overflow-x: scroll;
+        white-space: nowrap;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #eee;
+    }
+}
+
+/* -------------------- PROFILE SWITCHING STYLES -------------------- */
+
+/* Класс, который скрывает секции, когда они неактивны */
+.content-section.hidden {
+    display: none;
+}
+
+/* Класс, который показывает секцию и может добавить анимацию */
+.content-section.active {
+    display: block;
+    /* Optional: простая анимация появления */
+    animation: fadeIn 0.5s ease-in-out; 
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* -------------------- OVERVIEW SECTION STYLES -------------------- */
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.overview-card {
+    background-color: var(--color-background);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid var(--color-primary);
+}
+
+.overview-card h3 {
+    color: #666;
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+.overview-card .main-number {
+    display: block;
+    font-size: 2.5em;
+    font-weight: 700;
+    color: var(--color-dark);
+    line-height: 1;
+}
+
+.overview-card .main-number small {
+    font-size: 0.5em;
+    font-weight: 400;
+    color: var(--color-primary);
+}
+
+
+/* -------------------- HISTORY TABLE STYLES -------------------- */
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--color-background);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.history-table th, .history-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.history-table th {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+.history-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+
+/* -------------------- REWARDS STORE STYLES -------------------- */
+
+.rewards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.reward-item {
+    background-color: var(--color-background);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.reward-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.reward-item h4 {
+    color: var(--color-dark);
+    margin-bottom: 5px;
+}
+
+.reward-item p {
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+
+/* -------------------- SETTINGS FORM STYLES -------------------- */
+
+.settings-form {
+    max-width: 600px;
+    background-color: var(--color-background);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.settings-form .input-group {
+    margin-bottom: 15px;
+}
+
+.settings-form label {
+    font-weight: 500;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.settings-form input[type="text"],
+.settings-form input[type="email"],
+.settings-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.settings-form button {
+    margin-top: 10px;
+}
+
+/* -------------------- OVERVIEW SECTION STYLES (Обновление) -------------------- */
+
+.overview-grid {
+    /* Меняем сетку, чтобы она вмещала 4 элемента в ряд, если это возможно */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+/* Стили для карточки QR-кода */
+.qr-card {
+    text-align: center;
+    border-left: 5px solid var(--color-dark); /* Темный акцент для важного элемента */
+}
+
+/* Контейнер для размещения самого QR-кода */
+.qr-placeholder {
+    padding: 15px;
+    background-color: var(--color-background);
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin: 15px auto;
+    max-width: 180px; 
+    /* Убеждаемся, что QR-код центрирован */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.qr-placeholder img,
+.qr-placeholder canvas { /* JS-библиотеки часто генерируют canvas */
+    width: 100% !important;
+    height: auto !important;
+}
+
+.qr-caption {
+    font-size: 0.85em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* -------------------- LEADERBOARD SECTION STYLES -------------------- */
+
+.leaderboard-section {
+    padding: 60px 0;
+    background-color: #f7f7f7; /* Светлый фон для выделения секции */
+    text-align: center;
+}
+
+.leaderboard-section h2 {
+    color: var(--color-primary); /* Используем ваш фирменный зеленый цвет */
+    margin-bottom: 5px;
+}
+
+.section-subtitle {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/* Сетка для ТОП-3 */
+.leaderboard-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+    flex-wrap: wrap; 
+}
+
+.leader-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    width: 200px;
+    position: relative;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.leader-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.leader-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    border: 3px solid #ddd;
+    object-fit: cover;
+}
+
+.rank-badge {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    font-size: 2em;
+    padding: 5px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.stat-main {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--color-primary);
+    line-height: 1.2;
+    margin-top: 5px;
+}
+
+.stat-secondary {
+    font-size: 0.9em;
+    color: #999;
+}
+
+/* Специальные стили для мест, чтобы ТОП-1 был в центре и выделен */
+.rank-1 { 
+    order: 2; 
+    border-top: 5px solid gold; 
+    transform: scale(1.08); 
+    box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4);
+}
+.rank-2 { order: 1; border-top: 5px solid silver; }
+.rank-3 { order: 3; border-top: 5px solid #cd7f32; /* Бронзовый */ }
+
+
+/* Стили для Таблицы */
+.leaderboard-table {
+    width: 80%;
+    max-width: 900px; /* Ограничение ширины для лучшей читаемости */
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.leaderboard-table th, .leaderboard-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.leaderboard-table th {
+    background-color: var(--color-primary);
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.leaderboard-table tbody tr:nth-child(even) {
+    background-color: #fcfcfc;
+}
+
+.leaderboard-table tbody tr:hover {
+    background-color: #f0fff0; /* Светло-зеленый при наведении */
+}
+.reports-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.report-card {
+  background-color: #1f1f2b;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.report-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.report-info {
+  padding: 8px 10px;
+  font-size: 12px;
+}
+
+.report-coins {
+  font-weight: bold;
+  color: #8be46d;
+  margin-top: 4px;
+}
+
+.report-date {
+  opacity: 0.7;
+  margin-top: 2px;
+}
+.history-grid {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.history-card {
+    background: #1e1f26;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+}
+
+.history-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.history-info {
+    padding: 10px 12px;
+    font-size: 14px;
+}
+
+.history-info p {
+    margin: 4px 0;
+}
+
+.history-coins {
+    color: #8be46d;
+    font-weight: 600;
+}
+
+.history-date {
+    opacity: 0.7;
+    font-size: 12px;
+}
+/* ===== POPUP ===== */
+.popup {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999999;
+    animation: fadeIn 0.3s ease;
+}
+
+.popup.hidden {
+    display: none;
+}
+
+.popup-content {
+    background: #222836;
+    padding: 25px 30px;
+    border-radius: 12px;
+    text-align: center;
+    width: 300px;
+    animation: scaleIn 0.2s ease;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.popup-btn {
+    margin-top: 15px;
+    width: 100%;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; } to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* ===== Button loading animation ===== */
+.btn.loading {
+    pointer-events: none;
+    opacity: 0.7;
+    position: relative;
+}
+
+.btn.loading::after {
+    content: "...";
+    position: absolute;
+    right: 12px;
+}
+body.theme-dark {
+    background: radial-gradient(circle at top, #111827 0, #020617 45%, #000 100%);
+    color: #e5e7eb;
+    font-family: 'Roboto', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* HEADER */
+.header-glass {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    backdrop-filter: blur(16px);
+    background: rgba(15, 23, 42, 0.82);
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+/* HERO */
+.hero {
+    position: relative;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 5% 60px;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top left, rgba(74, 222, 128, 0.35), transparent 55%),
+                radial-gradient(circle at bottom right, rgba(129, 140, 248, 0.35), transparent 55%);
+    z-index: -2;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.6));
+    z-index: -1;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 40px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.hero-text h1 {
+    font-size: clamp(2.2rem, 3vw, 3.1rem);
+    line-height: 1.1;
+    margin-bottom: 16px;
+}
+
+.hero-text p {
+    font-size: 1rem;
+    color: #9ca3af;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+    margin-bottom: 10px;
+}
+
+.hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 0.85rem;
+    color: #9ca3af;
+    margin-top: 8px;
+}
+
+/* HERO STATS */
+.hero-stats {
+    display: grid;
+    gap: 12px;
+    align-content: center;
+}
+
+.hero-stat-card {
+    background: radial-gradient(circle at top, rgba(15,23,42,0.98), rgba(15,23,42,0.98));
+    border-radius: 16px;
+    padding: 14px 18px;
+    border: 1px solid rgba(55, 65, 81, 0.8);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.4);
+}
+
+.hero-stat-label {
+    font-size: 0.75rem;
+    color: #ffffff;
+}
+
+.hero-stat-number {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* BUTTONS */
+.btn {
+    border-radius: 999px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    border: none;
+    color: #0b1120;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+    box-shadow: 0 10px 30px rgba(22, 163, 74, 0.45);
+}
+
+.btn-ghost {
+    border-radius: 999px;
+    border: 1px solid rgba(148, 163, 184, 0.7);
+    color: #ffffff;
+    background: transparent;
+}
+
+.btn-ghost:hover {
+    background: rgba(15, 23, 42, 0.9);
+}
+
+/* GENERIC SECTIONS */
+.section-padding {
+    padding: 70px 5%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.section-subtitle,
+.subtitle {
+    text-align: center;
+    color: #9ca3af;
+    margin-bottom: 22px;
+}
+
+/* STEPS */
+.steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.step {
+    background: radial-gradient(circle at top, rgba(74,222,128,0.12), rgba(15,23,42,0.98));
+    border-radius: 18px;
+    padding: 18px 18px 16px;
+    border: 1px solid rgba(55,65,81,0.9);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.4);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.step:hover {
+    transform: translateY(-4px);
+    border-color: rgba(52, 211, 153, 0.9);
+    box-shadow: 0 24px 55px rgba(22,163,74,0.5);
+}
+
+.step-badge {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    border-radius: 999px;
+    border: 1px solid rgba(148,163,184,0.4);
+    color: #9ca3af;
+}
+
+.step-mini {
+    font-size: 0.85rem;
+    color: #9ca3af;
+}
+
+.step-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 0.9rem;
+    color: #4ade80;
+}
+
+/* ADVANTAGES / TECH / PARTNERS etc можно оставить твои, но 
+   чуть изменить фон, если нужно */
+
+/* REVEAL ANIMATIONS */
+.reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MODAL */
+.modal.hidden {
+    display: none;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+}
+
+.modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 42, 22, 0.8);
+    backdrop-filter: blur(6px);
+}
+
+.modal-content {
+    position: relative;
+    max-width: 360px;
+    margin: 100px auto 0;
+    background: #07bc4f;
+    border-radius: 18px;
+    padding: 22px 22px 18px;
+    border: 1px solid rgba(148,163,184,0.4);
+    box-shadow: 0 22px 60px rgba(0,0,0,0.8);
+}
+
+        
